@@ -25,6 +25,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .top{position:sticky;top:0;z-index:20;background:var(--bg);padding:calc(env(safe-area-inset-top) + 8px) 14px 8px;border-bottom:1px solid var(--line)}
 .top .row{display:flex;align-items:center;gap:8px;max-width:760px;margin:auto}
 .top h1{font-size:18px;margin:0;flex:1}
+.logo{width:44px;height:44px;border-radius:50%;flex:none;object-fit:cover;background:#fff;box-shadow:0 0 0 1px var(--line)}
 .ib{width:44px;height:44px;border:0;border-radius:12px;background:var(--card);display:grid;place-items:center;cursor:pointer;flex:none}
 .ib svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .datebox{position:relative;flex:1;height:44px;border-radius:12px;background:var(--card);display:grid;place-items:center;font-weight:600;font-size:15px;text-align:center;padding:0 6px}
@@ -67,6 +68,7 @@ label.f>input,label.f>select,label.f>textarea{margin-top:4px;color:var(--ink)}
 <body>
 
 <header class="top"><div class="row">
+  <img src="icon-180.png" class="logo" alt="" onerror="this.remove()">
   <button class="ib" data-act="prev" aria-label="اليوم اللي فات"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
   <div class="datebox"><span id="dateLbl"></span><input type="date" id="datePick" aria-label="اختار يوم"></div>
   <button class="ib" data-act="next" aria-label="اليوم اللي بعده"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
